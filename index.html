@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lucas Gomes Leria - Currículo Comex & Tech</title>
+    <title>Lucas Gomes Leria - Currículo Assistente de Importação</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -16,6 +16,208 @@
         ::-webkit-scrollbar-track { background: #f1f1f1; }
         ::-webkit-scrollbar-thumb { background: #888; border-radius: 4px; }
         ::-webkit-scrollbar-thumb:hover { background: #555; }
+        
+        /* CSS para impressão - uma página com formatação preservada */
+        @media print {
+            @page {
+                size: A4;
+                margin: 0.4cm;
+            }
+            
+            body {
+                background-color: white;
+                font-size: 10pt;
+                line-height: 1.4;
+            }
+            
+            .container {
+                max-width: 100% !important;
+                padding: 0 !important;
+            }
+            
+            .bg-white {
+                padding: 12px !important;
+                box-shadow: none !important;
+            }
+            
+            /* Reduzir espaçamentos de forma mais conservadora */
+            .mb-8 {
+                margin-bottom: 10px !important;
+            }
+            
+            .mb-6 {
+                margin-bottom: 8px !important;
+            }
+            
+            .mb-4 {
+                margin-bottom: 6px !important;
+            }
+            
+            .mt-4 {
+                margin-top: 6px !important;
+            }
+            
+            .mt-3 {
+                margin-top: 5px !important;
+            }
+            
+            .mt-2 {
+                margin-top: 4px !important;
+            }
+            
+            .mt-1 {
+                margin-top: 3px !important;
+            }
+            
+            .p-8 {
+                padding: 10px !important;
+            }
+            
+            .p-6 {
+                padding: 8px !important;
+            }
+            
+            .p-4 {
+                padding: 6px !important;
+            }
+            
+            .space-y-6 > * + * {
+                margin-top: 8px !important;
+            }
+            
+            .space-y-4 > * + * {
+                margin-top: 6px !important;
+            }
+            
+            .space-y-5 > * + * {
+                margin-top: 7px !important;
+            }
+            
+            /* Tamanhos de fonte mais próximos do original */
+            h1 {
+                font-size: 22pt !important;
+                margin-bottom: 6px !important;
+            }
+            
+            h2 {
+                font-size: 16pt !important;
+                margin-bottom: 8px !important;
+            }
+            
+            h3 {
+                font-size: 13pt !important;
+                margin-bottom: 6px !important;
+            }
+            
+            h4 {
+                font-size: 11pt !important;
+                margin-bottom: 4px !important;
+            }
+            
+            p {
+                font-size: 9pt !important;
+                line-height: 1.4 !important;
+            }
+            
+            li {
+                font-size: 9pt !important;
+                line-height: 1.4 !important;
+                margin-bottom: 3px !important;
+            }
+            
+            span {
+                font-size: 9pt !important;
+            }
+            
+            .text-4xl {
+                font-size: 22pt !important;
+            }
+            
+            .text-2xl {
+                font-size: 16pt !important;
+            }
+            
+            .text-xl {
+                font-size: 13pt !important;
+            }
+            
+            .text-lg {
+                font-size: 11pt !important;
+            }
+            
+            .text-sm {
+                font-size: 8.5pt !important;
+            }
+            
+            .text-xs {
+                font-size: 8pt !important;
+            }
+            
+            /* Imagem do perfil um pouco menor mas proporcional */
+            img {
+                width: 70px !important;
+                height: 70px !important;
+                margin-bottom: 4px !important;
+            }
+            
+            /* Header mais compacto mas legível */
+            .pt-16 {
+                padding-top: 12px !important;
+            }
+            
+            .pb-8 {
+                padding-bottom: 6px !important;
+            }
+            
+            .h-32 {
+                height: 24px !important;
+            }
+            
+            /* Gaps reduzidos mas não excessivamente */
+            .gap-8 {
+                gap: 6px !important;
+            }
+            
+            .gap-6 {
+                gap: 5px !important;
+            }
+            
+            .gap-4 {
+                gap: 4px !important;
+            }
+            
+            /* HR mais sutil */
+            hr {
+                margin: 6px 0 !important;
+                border-color: #e5e7eb !important;
+            }
+            
+            /* Grid com gap razoável */
+            .grid {
+                gap: 6px !important;
+            }
+            
+            /* Barras de progresso proporcionais */
+            .h-2 {
+                height: 4px !important;
+            }
+            
+            /* Espaçamento de listas mantido */
+            ul {
+                margin-left: 16px !important;
+            }
+            
+            /* Espaçamento entre itens de lista */
+            .space-y-1\.5 > * + * {
+                margin-top: 4px !important;
+            }
+            
+            /* Evitar quebra de página dentro de seções */
+            .bg-gray-50 {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+        }
     </style>
 </head>
 <body class="antialiased">
@@ -28,13 +230,17 @@
                 <img src="https://avatars.githubusercontent.com/u/128545102?v=4" alt="Foto de Lucas Gomes Leria"
                     class="relative z-10 w-32 h-32 rounded-full border-4 border-blue-600 shadow-md mb-4 object-cover">
                 <h1 class="text-4xl font-extrabold text-gray-800">Lucas Gomes Leria</h1>
-                <p class="text-xl text-blue-700 font-semibold mt-1">Operações Aduaneiras | Análise de Dados | Automação</p>
+                <p class="text-xl text-blue-700 font-semibold mt-1">Assistente de Importação | Operações Aduaneiras | Análise de Dados & Automação</p>
                     <div class="flex flex-wrap justify-center items-center text-gray-700 mt-4 gap-4 md:gap-6">
                     <span class="flex items-center"><i class="fas fa-envelope text-blue-600 mr-2"></i>lucasleria17@gmail.com</span>
                     <span class="flex items-center"><i class="fas fa-mobile-alt text-blue-600 mr-2"></i>+55 11 94573-5280</span>
                     <span class="flex items-center"><i class="fas fa-map-marker-alt text-blue-600 mr-2"></i>Guarulhos, SP</span>
                     <span class="flex items-center font-semibold text-blue-700"><i class="fas fa-language mr-2"></i>Inglês C1 (Avançado)</span>
+                </div>
+                <div class="flex flex-wrap justify-center items-center text-gray-700 mt-3 gap-4 md:gap-6">
+                    <span class="flex items-center"><i class="fas fa-globe text-blue-600 mr-2"></i><a href="https://portfolio-lucas-leria.vercel.app/" target="_blank" class="hover:underline">Portfólio</a></span>
                     <span class="flex items-center"><i class="fab fa-linkedin text-blue-600 mr-2"></i><a href="https://www.linkedin.com/in/lucasleria" target="_blank" class="hover:underline">LinkedIn</a></span>
+                    <span class="flex items-center"><i class="fab fa-github text-blue-600 mr-2"></i><a href="https://www.github.com/lucasgleria" target="_blank" class="hover:underline">GitHub</a></span>
                 </div>
             </div>
 
@@ -43,7 +249,7 @@
                     <i class="fas fa-bullseye text-blue-600 mr-3"></i>Objetivo Profissional
                 </h2>
                 <p class="text-gray-700 leading-relaxed">
-                    Busco uma oportunidade em <strong>Comércio Exterior / Despacho Aduaneiro</strong> onde eu possa aliar minha vivência prática em operações aéreas (DIs, DUIMPs, CCT) à minha forte base tecnológica. Meu objetivo é garantir a agilidade e conformidade nos processos de importação/exportação, utilizando minha expertise em análise de dados, automação de rotinas (Python/SQL) e Business Intelligence para otimizar fluxos, reduzir trabalhos manuais, mitigar erros operacionais e gerar inteligência para o negócio.
+                    Busco uma posição como <strong>Assistente de Importação</strong> onde eu possa aplicar minha experiência prática em operações aduaneiras aéreas (DIs, DUIMPs, CCT) aliada à minha forte base tecnológica em análise de dados e automação. Com vivência no monitoramento integral de processos de despacho aéreo e gestão de conformidade aduaneira, possuo expertise em otimização de rotinas operacionais, tratamento rigoroso de dados sensíveis e cumprimento de prazos críticos. Meu diferencial são meus conhecimentos em automação com Python e SQL para acelerar processos de desembaraço, reduzir erros manuais e gerar inteligência estratégica para o negócio, sempre com foco em conformidade, agilidade e excelência operacional. Tenho mentalidade de aprendizado contínuo e estudos, o que me motiva a estar sempre atualizado com as melhores práticas do setor e buscar constantemente aprimoramento técnico e profissional.
                 </p>
             </div>
 
@@ -60,29 +266,33 @@
                             <div>
                                 <h4 class="font-bold text-gray-800 border-b-2 border-blue-200 pb-1 mb-2">Comex & Logística</h4>
                                 <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
-                                    <li>Portal Único (DUIMP, CCT)</li>
-                                    <li>Despacho Aéreo (DIs)</li>
-                                    <li>Follow-up de Importação</li>
-                                    <li>Análise de Documentos (AWB, Invoice, PL)</li>
+                                    <li><strong>Portal Único</strong> (DUIMP, CCT) - Experiência prática</li>
+                                    <li><strong>Despacho Aéreo</strong> (DIs) - Experiência atual</li>
+                                    <li>Follow-up completo de Importação</li>
+                                    <li>Análise de Documentos (MAWB, HAWB, Manifesto, Packing List, Invoice, DAI, DAPEs, etc.)</li>
+                                    <li>Conformidade Aduaneira e aplicação rigorosa de normas</li>
+                                    <li>Tratamento de dados sensíveis e prazos críticos</li>
                                 </ul>
                             </div>
                             
-                            <div>
+                            <div>   
                                 <h4 class="font-bold text-gray-800 border-b-2 border-blue-200 pb-1 mb-2">Dados & BI</h4>
                                 <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
-                                    <li>Excel Avançado & Power BI</li>
-                                    <li>Qlik Sense (Desenvolvimento)</li>
-                                    <li>SQL (Extração e modelagem)</li>
-                                    <li>ETL e Limpeza de Dados</li>
+                                    <li><strong>Excel/Google Sheets</strong> & <strong>Power BI</strong></li>
+                                    <li><strong>Qlik Sense</strong> (Desenvolvimento de dashboards)</li>
+                                    <li><strong>SQL</strong> (MySQL, PostgreSQL, Sqlite3) - Extração e modelagem</li>
+                                    <li><strong>ETL</strong> e Limpeza de Dados</li>
+                                    <li>Análise de KPIs e métricas operacionais</li>
                                 </ul>
                             </div>
                             
                             <div>
                                 <h4 class="font-bold text-gray-800 border-b-2 border-blue-200 pb-1 mb-2">Automação & Tech</h4>
                                 <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
-                                    <li>Python (Scripts e automação)</li>
-                                    <li>OCR (Extração de texto de PDFs/Imagens)</li>
-                                    <li>Consumo de APIs</li>
+                                    <li><strong>Python</strong> (Scripts, automação, ETL, Data Pipelines)</li>
+                                    <li><strong>OCR</strong> (EasyOCR, Tesseract) - Aplicável a documentos aduaneiros</li>
+                                    <li>Consumo de APIs e integração de sistemas</li>
+                                    <li>Versionamento (Git, GitHub)</li>
                                 </ul>
                             </div>
                         </div>
@@ -94,16 +304,23 @@
                         </h3>
                         <div class="space-y-4">
                             <div>
-                                <p class="text-gray-800 font-medium text-sm">Inglês - Avançado/Fluente (C1)</p>
+                                <p class="text-gray-800 font-medium text-sm">Inglês - Avançado/Fluente (C1 CEFR)</p>
                                 <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
-                                    <div class="bg-blue-600 h-2 rounded-full" style="width: 90%;"></div>
+                                    <div class="bg-blue-600 h-2 rounded-full" style="width: 97%;"></div>
                                 </div>
-                                <p class="text-xs text-gray-500 mt-1">Leitura técnica e comunicação comercial.</p>
+                                <p class="text-xs text-gray-500 mt-1">Leitura e comunicação.</p>
                             </div>
                             <div>
-                                <p class="text-gray-800 font-medium text-sm">Espanhol - Intermediário</p>
+                                <p class="text-gray-800 font-medium text-sm">Espanhol - Básico-Intermediário</p>
                                 <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
-                                    <div class="bg-blue-400 h-2 rounded-full" style="width: 50%;"></div>
+                                    <div class="bg-blue-400 h-2 rounded-full" style="width: 45%;"></div>
+                                </div>
+                                <p class="text-xs text-gray-500 mt-1">Sem estudo acadêmico.</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-800 font-medium text-sm">Português - Nativo</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2 mt-1">
+                                    <div class="bg-blue-600 h-2 rounded-full" style="width: 100%;"></div>
                                 </div>
                             </div>
                         </div>
@@ -115,23 +332,60 @@
                         </h3>
                         <div class="space-y-4">
                             <div>
-                                <h4 class="font-medium text-gray-800 text-sm">Graduação Tecnológica em Banco de Dados</h4>
-                                <p class="text-xs text-gray-600">UNESA | Conclusão: Jun 2025</p>
+                                <h4 class="font-medium text-gray-800 text-sm">Graduação em Banco de Dados</h4>
+                                <p class="text-xs text-gray-600">UNESA | Mar 2023 - Jun 2025</p>
                             </div>
                             <div>
-                                <h4 class="font-medium text-gray-800 text-sm">Técnico em TI Integrado</h4>
-                                <p class="text-xs text-gray-600">ENIAC | 2020 - 2022</p>
+                                <h4 class="font-medium text-gray-800 text-sm"> EM Integrado ao Técnico em TI</h4>
+                                <p class="text-xs text-gray-600">ENIAC | Jan 2020 - Dez 2022</p>
                             </div>
-                            
-                            <hr class="border-gray-200">
-                            
-                            <h4 class="font-bold text-gray-800 text-sm mt-2">Certificações Relevantes</h4>
-                            <ul class="list-disc list-inside text-gray-700 text-xs space-y-1">
-                                <li>Data Science e ML com Qlik Sense (BIX)</li>
-                                <li>Desenvolvedor Qlik Sense 2.0 (BIX)</li>
-                                <li>Ciência de Dados com Python (DIO)</li>
-                            </ul>
                         </div>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-semibold text-gray-700 mb-4 flex items-center">
+                            <i class="fas fa-certificate text-blue-600 mr-3"></i>Certificações
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm">Data Science e Machine Learning com Qlik Sense</h4>
+                                <p class="text-xs text-gray-600">BIX Tecnologia | Jun 2025</p>
+                                <p class="text-xs text-gray-500 mt-1">Curso de 4,8h - <a href="https://ude.my/UC-b5f0422e-a2d4-4ab9-bba4-c094f5a71142" target="_blank" class="text-blue-600 hover:underline">Ver certificado</a></p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm">Desenvolvedor Qlik Sense 2.0</h4>
+                                <p class="text-xs text-gray-600">BIX Tecnologia</p>
+                                <p class="text-xs text-gray-500 mt-1">Desenvolvimento de dashboards - <a href="https://ude.my/UC-47694e15-7630-43a5-bfca-27533771b03c" target="_blank" class="text-blue-600 hover:underline">Ver certificado</a></p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm">Ciência de Dados com Python</h4>
+                                <p class="text-xs text-gray-600">DIO | Ago 2023</p>
+                                <p class="text-xs text-gray-500 mt-1">Curso de 80h - Powered by Ifood | Código: AFDC8DC6</p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm">Aceleração Microsoft AI Agents</h4>
+                                <p class="text-xs text-gray-600">DIO</p>
+                                <p class="text-xs text-gray-500 mt-1">Aceleração de IA com foco em agentes Microsoft | Código: NIXZBOGG</p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm">Cloud Computing</h4>
+                                <p class="text-xs text-gray-600">KaSolution | Mai 2023</p>
+                                <p class="text-xs text-gray-500 mt-1">Curso de 4h - Powered by AWS | Código: 03750-67718</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-semibold text-gray-700 mb-4 flex items-center">
+                            <i class="fas fa-users text-blue-600 mr-3"></i>Soft Skills
+                        </h3>
+                        <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+                            <li><strong>Proatividade</strong> - Identificação e resolução antecipada de problemas</li>
+                            <li><strong>Resolução de Problemas Complexos</strong> - Análise crítica e soluções eficientes</li>
+                            <li><strong>Trabalho em Equipe</strong> - Colaboração efetiva em ambientes multidisciplinares</li>
+                            <li><strong>Gerenciamento de Tempo</strong> - Priorização e cumprimento de prazos críticos</li>
+                            <li><strong>Organização</strong> - Gestão eficiente de múltiplas operações simultâneas</li>
+                        </ul>
                     </div>
 
                 </div>
@@ -149,22 +403,24 @@
                                     <h3 class="text-lg font-bold text-gray-800">Assistente de Operações Aéreas | MS Aduanas</h3>
                                     <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded border border-blue-400">Atual</span>
                                 </div>
-                                <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Out 2025 - Momento</p>
+                                <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Out 2025 - Momento | CLT Integral</p>
                                 <ul class="list-disc list-inside text-gray-700 text-sm space-y-1.5 ml-2">
-                                    <li>Responsável pelo follow-up completo do processo de despacho aéreo (DIs e DUIMPs), desde o recebimento do extrato até a liberação da carga.</li>
-                                    <li>Gestão e lançamento do Controle de Carga e Trânsito (CCT) no Portal Único, garantindo a conformidade aduaneira.</li>
-                                    <li>Aplicação de conhecimentos em análise de dados para otimizar rotinas de controle de informações críticas, acelerando o fluxo de desembaraço.</li>
+                                    <li>Responsável pelo <strong>monitoramento integral</strong> do processo de despacho aéreo (DIs e DUIMPs), abrangendo desde o recebimento do extrato até a retirada da mercadoria no aeroporto pela transportadora.</li>
+                                    <li>Gestão e lançamento do <strong>Controle de Carga e Trânsito (CCT)</strong> no Portal Único, garantindo a integridade e conformidade de dados para liberação aduaneira.</li>
+                                    <li><strong>Foco na otimização e automatização</strong> de rotinas operacionais e no controle de informações críticas para acelerar o processo de desembaraço aéreo.</li>
+                                    <li>Experiência na <strong>aplicação rigorosa de normas</strong> e <strong>tratamento de dados sensíveis</strong> dentro de <strong>prazos críticos</strong>, garantindo conformidade aduaneira.</li>
+                                    <li>Aplicação de conhecimentos em análise de dados para identificar gargalos e otimizar fluxos de trabalho, resultando em maior agilidade operacional.</li>
                                 </ul>
                             </div>
 
                             <hr class="border-gray-200">
 
                             <div>
-                                <h3 class="text-lg font-bold text-gray-800">Analista de Dados de Clientes | CLA</h3>
-                                <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Mar 2023 - Momento (Noturno)</p>
+                                <h3 class="text-lg font-bold text-gray-800">Gerenciamento de Clientes | CLA </h3>
+                                <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Mar 2023 - Momento (Período Noturno)</p>
                                 <ul class="list-disc list-inside text-gray-700 text-sm space-y-1.5 ml-2">
-                                    <li>Gerenciamento e organização de banco de dados e documentações de clientes.</li>
-                                    <li>Identificação de padrões em dados para criação de lógicas de negócio e otimização de fluxos de trabalho internos.</li>
+                                    <li>Gerenciamento e organização de dados e documentações de clientes</li>
+                                    <li><strong>Otimização de fluxos de trabalho internos</strong> através da análise de dados e identificação de oportunidades de melhoria.</li>
                                 </ul>
                             </div>
 
@@ -174,8 +430,30 @@
                                 <h3 class="text-lg font-bold text-gray-800">Estágio em Análise de CRM / Dados | OverStack</h3>
                                 <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Ago 2022 - Fev 2023</p>
                                 <ul class="list-disc list-inside text-gray-700 text-sm space-y-1.5 ml-2">
-                                    <li>Extração (ETL), limpeza e análise de dados de clientes usando sistemas como Hubspot para gerar relatórios e apoiar decisões comerciais.</li>
-                                    <li>Manutenção de plataformas digitais e tratamento de informações comerciais.</li>
+                                    <li><strong>Extração (ETL), limpeza e análise</strong> de dados de clientes usando sistemas como Hubspot e Rubeus para gerar relatórios e apoiar decisões comerciais.</li>
+                                    <li>Manutenção de plataformas digitais e tratamento de informações comerciais, melhorando a qualidade dos dados de pipeline.</li>
+                                </ul>
+                            </div>
+
+                            <hr class="border-gray-200">
+
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800">Estágio em Desenvolvimento Front-End | OverStack</h3>
+                                <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Ago 2022 - Fev 2023</p>
+                                <ul class="list-disc list-inside text-gray-700 text-sm space-y-1.5 ml-2">
+                                    <li>Desenvolvimento, nutrição e manutenção de Landing Pages.</li>
+                                    <li>Experiência em criação de interfaces web responsivas e otimizadas.</li>
+                                </ul>
+                            </div>
+
+                            <hr class="border-gray-200">
+
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800">Prática Profissional de Marketing Copywriter | ENIAC</h3>
+                                <p class="text-gray-500 text-sm mb-2"><i class="fas fa-calendar-alt mr-1"></i> Fev 2021 - Dez 2021</p>
+                                <ul class="list-disc list-inside text-gray-700 text-sm space-y-1.5 ml-2">
+                                    <li>Redação de textos de marketing para Landing Pages, através do Núcleo Audiovisual ENIAC (NAVE).</li>
+                                    <li>Desenvolvimento de habilidades em comunicação escrita e estratégias de marketing digital.</li>
                                 </ul>
                             </div>
                         </div>
@@ -192,27 +470,27 @@
                                     Otimização Logística & Supply Chain (Estudo de Caso) <i class="fas fa-external-link-alt text-xs ml-1"></i>
                                 </a>
                                 <p class="text-gray-700 text-sm mt-1">
-                                    <strong>O que é:</strong> Aplicação de Análise de Decisão de Múltiplos Critérios (MCDA) para determinar a localização ideal de um novo Centro de Distribuição logístico.
+                                    <strong>O que é:</strong> Aplicação de Análise de Decisão de Múltiplos Critérios (MCDA - TOPSIS) para determinar a localização ideal de um novo Centro de Distribuição logístico, envolvendo ETL de dados geográficos e KPIs estratégicos.
                                 </p>
                                 <p class="text-gray-700 text-sm mt-1">
-                                    <strong>Valor para o Comex:</strong> Demonstra forte capacidade analítica em logística, tratamento de dados geográficos (ETL) e análise de KPIs para redução de custos de frete e operação.
+                                    <strong>Valor para Importação:</strong> Demonstra forte capacidade analítica em logística internacional, tratamento de dados geográficos (ETL) e análise de KPIs para redução de custos de frete e operação. Essencial para otimização de rotas de importação e seleção de fornecedores estratégicos.
                                 </p>
-                                <p class="text-xs text-gray-500 mt-1"><strong>Tecnologias:</strong> Python, Pandas, Análise de Dados.</p>
+                                <p class="text-xs text-gray-500 mt-1"><strong>Tecnologias:</strong> Python, Pandas, Numpy, Scikit-learn, Streamlit.</p>
                             </div>
 
                             <hr class="border-gray-200">
 
                             <div>
                                 <a href="https://github.com/lucasgleria/lleria-mednizer" target="_blank" class="text-lg font-bold text-blue-700 hover:underline">
-                                    Automação de Leitura de Documentos via OCR <i class="fas fa-external-link-alt text-xs ml-1"></i>
+                                    Automação de Leitura de Documentos via OCR (Projeto Acadêmico) <i class="fas fa-external-link-alt text-xs ml-1"></i>
                                 </a>
                                 <p class="text-gray-700 text-sm mt-1">
-                                    <strong>O que é:</strong> Sistema desenvolvido para extrair automaticamente dados e textos de imagens e PDFs, cadastrando-os em um banco de dados sem necessidade de digitação manual.
+                                    <strong>O que é:</strong> Sistema desenvolvido para extrair automaticamente dados e textos de imagens e PDFs utilizando OCR (EasyOCR/Tesseract), cadastrando-os em um banco de dados sem necessidade de digitação manual.
                                 </p>
                                 <p class="text-gray-700 text-sm mt-1">
-                                    <strong>Valor para o Comex:</strong> A mesma tecnologia pode ser facilmente aplicada para ler Invoices, Packing Lists, BLs e AWBs, eliminando o erro humano e acelerando o <em>data entry</em> no Siscomex ou ERP aduaneiro.
+                                    <strong>Valor para Importação:</strong> Tecnologia diretamente aplicável para automatizar a leitura e extração de dados de <strong>Invoices, Packing Lists e AWBs</strong>, eliminando o erro humano e acelerando significativamente o <em>data entry</em> no Siscomex ou CMS+. Reduzindo tempo de processamento e aumentando precisão na digitação de informações críticas.
                                 </p>
-                                <p class="text-xs text-gray-500 mt-1"><strong>Tecnologias:</strong> Python, EasyOCR, Tesseract, SQL.</p>
+                                <p class="text-xs text-gray-500 mt-1"><strong>Tecnologias:</strong> Python, EasyOCR, Tesseract, OpenCV, SQLite3.</p>
                             </div>
 
                             <hr class="border-gray-200">
@@ -222,11 +500,27 @@
                                     Chatbot Corporativo Inteligente (API) <i class="fas fa-external-link-alt text-xs ml-1"></i>
                                 </a>
                                 <p class="text-gray-700 text-sm mt-1">
-                                    <strong>O que é:</strong> Integração de IA Generativa para criar um assistente virtual capaz de responder perguntas contextuais baseadas em diretrizes específicas.
+                                    <strong>O que é:</strong> Integração de IA Generativa (Google Gemini API) para criar um assistente virtual capaz de responder perguntas contextuais baseadas em diretrizes específicas, com mecanismo de Roles para interações personalizadas.
                                 </p>
                                 <p class="text-gray-700 text-sm mt-1">
-                                    <strong>Valor para o Comex:</strong> Conhecimento prático de como implementar IA para automatizar atendimento a clientes (status de carga) ou atuar como base de conhecimento de legislação aduaneira interna.
+                                    <strong>Valor para Importação:</strong> Conhecimento prático de como implementar IA para automatizar atendimento a clientes (consultas de status de carga, rastreamento de importação) ou atuar como base de conhecimento de legislação aduaneira interna. Pode ser adaptado para suporte técnico em processos de importação e respostas rápidas sobre conformidade.
                                 </p>
+                                <p class="text-xs text-gray-500 mt-1"><strong>Tecnologias:</strong> Python, Google Gemini API, React, Flask, Tailwind CSS.</p>
+                            </div>
+
+                            <hr class="border-gray-200">
+
+                            <div>
+                                <a href="https://portfolio-lucas-leria.vercel.app/" target="_blank" class="text-lg font-bold text-blue-700 hover:underline">
+                                    Portfólio Interativo CLI (Em Produção) <i class="fas fa-external-link-alt text-xs ml-1"></i>
+                                </a>
+                                <p class="text-gray-700 text-sm mt-1">
+                                    <strong>O que é:</strong> Portfólio profissional interativo desenvolvido em Next.js e TypeScript, simulando uma interface de terminal (CLI) com assistente de IA integrado. Apresenta 19+ projetos organizados por categoria, com sistema de comandos funcional e design responsivo.
+                                </p>
+                                <p class="text-gray-700 text-sm mt-1">
+                                    <strong>Valor para Importação:</strong> Demonstra competências técnicas avançadas em desenvolvimento full-stack, automação de processos, integração de APIs e análise de dados. Essencial para criação de dashboards personalizados, automação de relatórios operacionais e desenvolvimento de ferramentas internas para otimização de processos de importação.
+                                </p>
+                                <p class="text-xs text-gray-500 mt-1"><strong>Tecnologias:</strong> Next.js 15, TypeScript, Tailwind CSS, Google Gemini API, Socket.IO, React 19.</p>
                             </div>
                         </div>
                     </div>
